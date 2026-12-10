@@ -98,3 +98,57 @@ section h2 {
     padding: 15px 25px;
     border-radius: 20px;
 }
+
+footer {
+    background-color: #1e1e1e;
+    text-align: center;
+    padding: 25px;
+    color: #bbbbbb;
+}
+
+button {
+    background-color: #1db954;
+    color: #121212;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #1ed760;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+    border: 1px solid #555;
+    background-color: #242424;
+    color: white;
+    margin-bottom: 20px;
+}
+
+#listaFavoritos p {
+    margin: 10px 0;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    #inicio h2 {
+        font-size: 25px;
+    }
+
+    .card {
+        min-width: 100%;
+    }
+}
