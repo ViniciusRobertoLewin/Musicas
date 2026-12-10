@@ -60,3 +60,4 @@ function mostrarFavoritos() {
         listaFavoritos.appendChild(item);
     });
 }
+console.log("Pesquisa e favoritos funcionando!");
