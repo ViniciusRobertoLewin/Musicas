@@ -1,0 +1,23 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+header {
+    background-color: #1e1e1e;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: #1db954;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
